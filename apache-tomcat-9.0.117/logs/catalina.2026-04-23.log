@@ -1,0 +1,45 @@
+23-Apr-2026 14:12:48.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.117
+23-Apr-2026 14:12:48.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 18:21:16 UTC
+23-Apr-2026 14:12:48.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.117.0
+23-Apr-2026 14:12:48.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+23-Apr-2026 14:12:48.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.1.166-197.305.amzn2023.x86_64
+23-Apr-2026 14:12:48.112 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 14:12:48.112 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/lib/jvm/java-17-amazon-corretto.x86_64
+23-Apr-2026 14:12:48.117 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+9-LTS
+23-Apr-2026 14:12:48.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Amazon.com Inc.
+23-Apr-2026 14:12:48.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /root/Jenkins-Project1/apache-tomcat-9.0.117
+23-Apr-2026 14:12:48.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /root/Jenkins-Project1/apache-tomcat-9.0.117
+23-Apr-2026 14:12:48.135 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 14:12:48.135 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+23-Apr-2026 14:12:48.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+23-Apr-2026 14:12:48.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 14:12:48.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 14:12:48.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 14:12:48.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 14:12:48.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/root/Jenkins-Project1/apache-tomcat-9.0.117/conf/logging.properties
+23-Apr-2026 14:12:48.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 14:12:48.137 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 14:12:48.137 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 14:12:48.137 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+23-Apr-2026 14:12:48.137 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+23-Apr-2026 14:12:48.137 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+23-Apr-2026 14:12:48.137 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/root/Jenkins-Project1/apache-tomcat-9.0.117
+23-Apr-2026 14:12:48.137 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/root/Jenkins-Project1/apache-tomcat-9.0.117
+23-Apr-2026 14:12:48.138 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/root/Jenkins-Project1/apache-tomcat-9.0.117/temp
+23-Apr-2026 14:12:48.140 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+23-Apr-2026 14:12:48.619 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 14:12:48.674 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [820] milliseconds
+23-Apr-2026 14:12:48.748 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 14:12:48.749 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.117]
+23-Apr-2026 14:12:48.758 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/ROOT]
+23-Apr-2026 14:12:49.157 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/ROOT] has finished in [399] ms
+23-Apr-2026 14:12:49.158 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/docs]
+23-Apr-2026 14:12:49.202 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/docs] has finished in [44] ms
+23-Apr-2026 14:12:49.203 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/examples]
+23-Apr-2026 14:12:49.542 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/examples] has finished in [339] ms
+23-Apr-2026 14:12:49.543 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/host-manager]
+23-Apr-2026 14:12:49.569 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/host-manager] has finished in [26] ms
+23-Apr-2026 14:12:49.569 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/manager]
+23-Apr-2026 14:12:49.602 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/root/Jenkins-Project1/apache-tomcat-9.0.117/webapps/manager] has finished in [33] ms
+23-Apr-2026 14:12:49.609 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 14:12:49.624 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [949] milliseconds
